@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>500 - Server Error</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            background: #0a0a1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        .container {
+            max-width: 500px;
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 50px 40px;
+        }
+        h1 { font-size: 6rem; font-weight: 800; background: linear-gradient(135deg, #ff6b6b, #ff4444); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1; }
+        h2 { margin: 10px 0; }
+        p { color: rgba(255,255,255,0.5); margin-bottom: 20px; }
+        .btn { display: inline-block; padding: 12px 30px; border-radius: 50px; background: linear-gradient(135deg, rgba(76,175,80,0.9), rgba(46,125,50,0.9)); color: white; text-decoration: none; font-weight: 600; transition: all 0.3s; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(76,175,80,0.3); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>500</h1>
+        <h2>Server Error</h2>
+        <p>Something went wrong on our end. Please try again later.</p>
+        <a href="/" class="btn">Go to Home</a>
+    </div>
+</body>
+</html>
